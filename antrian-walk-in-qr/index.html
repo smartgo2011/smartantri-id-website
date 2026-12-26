@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#d71920">
+<title>Antrian Walk-In, Tiket Termal & QR Pelacakan | smartantri.id</title>
+<meta name="description" content="Sistem antrian walk-in smartantri.id dengan kelas Normal, Priority, dan VIP per loket, tiket termal, display panggilan, serta opsi QR untuk memantau antrean dari ponsel.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.smartantri.id/antrian-walk-in-qr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="smartantri.id">
+<meta property="og:title" content="Antrian Walk-In, Tiket Termal & QR Pelacakan | smartantri.id">
+<meta property="og:description" content="Antrian walk-in kelas Normal, Priority, dan VIP per loket dengan tiket termal dan opsi QR untuk memantau antrean dari ponsel.">
+<meta property="og:url" content="https://www.smartantri.id/antrian-walk-in-qr/">
+<meta property="og:image" content="https://www.smartantri.id/assets/logo-smartantri-id-horizontal.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--red:#d71920;--red2:#ad1116;--ink:#171819;--muted:#62676c;--line:#dfe2e4;--surface:#f5f6f7;--black:#111213;--amber:#f59e0b;--violet:#7c3aed;--green:#16834a;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(calc(100% - 40px),var(--max));margin:auto}.eyebrow{color:var(--red);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:.82rem;margin:0 0 14px}.eyebrow:before{content:"";display:inline-block;width:24px;height:2px;background:currentColor;vertical-align:middle;margin-right:9px}h1,h2,h3{line-height:1.08;letter-spacing:-.035em;margin:0}h1{font-size:clamp(2.6rem,6vw,5.3rem)}h2{font-size:clamp(2rem,4vw,3.45rem)}h3{font-size:1.25rem}p{margin:0}.muted{color:var(--muted)}.section{padding:96px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:44px}.section-head p{max-width:440px;color:var(--muted)}.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 22px;border-radius:8px;border:1px solid transparent;font-weight:800;cursor:pointer}.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red2)}.btn-outline{border-color:var(--line);background:#fff}.btn-dark{background:var(--black);color:#fff}
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand img{width:176px;height:55px;object-fit:contain}.nav-links{display:flex;gap:22px;font-weight:700;font-size:.92rem}.nav-links a:hover{color:var(--red)}.nav .btn{min-height:42px;padding:0 16px}
+.hero{padding:64px 0 78px;position:relative}.hero:after{content:"";position:absolute;right:-190px;top:0;width:430px;height:430px;background:repeating-linear-gradient(135deg,transparent 0 17px,rgba(215,25,32,.07) 17px 18px);z-index:-1}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center}.hero-copy>p{font-size:clamp(1.05rem,2vw,1.22rem);color:var(--muted);margin:26px 0 30px;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap}.hero-note{display:flex;gap:10px;align-items:center;margin-top:26px;color:var(--muted);font-size:.9rem}.check{display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#fff0f0;color:var(--red);font-weight:900}
+.demo{background:var(--black);color:#fff;border-radius:18px;padding:22px;box-shadow:0 28px 70px rgba(0,0,0,.22)}.demo-top{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:18px}.demo-top small{color:#b9bdc0}.live{color:#7ee2a8;font-weight:800}.demo-grid{display:grid;grid-template-columns:1fr 210px;gap:16px}.kiosk{background:#fff;color:var(--ink);border-radius:14px;padding:20px}.kiosk h3{margin-bottom:6px}.kiosk p{color:var(--muted);font-size:.9rem}.class-grid{display:grid;gap:10px;margin:18px 0}.class-btn{border:2px solid var(--line);background:#fff;border-radius:12px;padding:14px;text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center}.class-btn b{display:block}.class-btn span{color:var(--muted);font-size:.84rem}.class-btn[aria-pressed=true]{border-color:var(--red);background:#fff7f7}.dot{width:14px;height:14px;border-radius:50%;flex:none}.normal{background:var(--green)}.priority{background:var(--amber)}.vip{background:var(--violet)}.kiosk select{width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px}.kiosk .btn{width:100%}
+.ticket{background:#fff;color:#111;border-radius:4px;padding:18px 16px;text-align:center;position:relative;align-self:start}.ticket:before,.ticket:after{content:"";position:absolute;left:0;right:0;height:8px;background:radial-gradient(circle at 6px 0,transparent 5px,#fff 5.5px);background-size:14px 8px}.ticket:before{top:-7px;transform:rotate(180deg)}.ticket:after{bottom:-7px}.ticket small{text-transform:uppercase;letter-spacing:.08em;color:#666}.ticket-number{font-size:3rem;font-weight:900;letter-spacing:-.04em;line-height:1;margin:12px 0}.ticket-meta{font-size:.84rem;color:#555}.qr{width:104px;height:104px;margin:16px auto 8px;display:grid;grid-template-columns:repeat(9,1fr);grid-template-rows:repeat(9,1fr);gap:2px;padding:7px;border:2px solid #111}.qr i{background:#fff}.qr i.on{background:#111}.ticket .scan{font-size:.78rem;font-weight:800}.demo-foot{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.demo-stat{background:#1d1f21;border:1px solid #303336;border-radius:12px;padding:14px}.demo-stat b{display:block;font-size:1.45rem}.demo-stat span{color:#b9bdc0;font-size:.8rem}
+.classes{background:var(--surface)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);padding:30px;border-top:5px solid var(--green)}.card:nth-child(2){border-top-color:var(--amber)}.card:nth-child(3){border-top-color:var(--violet)}.card .tag{font-weight:900;text-transform:uppercase;letter-spacing:.06em;font-size:.78rem}.card h3{margin:18px 0 10px}.card p,.card li{color:var(--muted)}.card ul{padding-left:20px}.note{margin-top:18px;padding:16px 18px;background:#fff;border-left:4px solid var(--red);color:var(--muted)}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}.step{padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.step b{color:var(--red);font-size:.82rem;letter-spacing:.08em}.step h3{margin:34px 0 10px}.step p{color:var(--muted);font-size:.94rem}
+.split{display:grid;grid-template-columns:.92fr 1.08fr;gap:64px;align-items:center}.split p.lead{color:var(--muted);margin:20px 0 26px}.feature-list{display:grid;gap:0;border-top:1px solid var(--line)}.feature{display:grid;grid-template-columns:42px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}.feature span{width:34px;height:34px;border-radius:50%;background:#fff0f0;color:var(--red);display:grid;place-items:center;font-weight:900}.feature p{color:var(--muted);font-size:.93rem}
+.phone-wrap{background:var(--surface);padding:42px;display:grid;place-items:center}.phone{width:min(330px,100%);background:#111;border-radius:38px;padding:12px;box-shadow:0 26px 60px rgba(0,0,0,.22)}.phone-screen{background:#fff;border-radius:29px;padding:26px 22px;min-height:560px}.phone-screen small{color:var(--muted)}.phone-number{font-size:3.6rem;font-weight:900;line-height:1;margin:18px 0}.progress{height:10px;background:#eceeef;border-radius:99px;overflow:hidden;margin:22px 0}.progress i{display:block;height:100%;width:64%;background:var(--red)}.phone-row{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line)}.phone-alert{background:#fff7f7;border:1px solid #ffd6d8;padding:14px;border-radius:12px;margin-top:20px;font-size:.9rem}
+.designer{background:var(--black);color:#fff}.designer .section-head p{color:#c4c7c9}.designer-grid{display:grid;grid-template-columns:1fr 360px;gap:56px;align-items:start}.controls{display:grid;grid-template-columns:1fr 1fr;gap:16px}.control label{display:block;font-weight:800;font-size:.88rem;margin-bottom:7px}.control input,.control select{width:100%;padding:12px;border-radius:9px;border:1px solid #3a3d40;background:#1b1d1f;color:#fff}.switch{display:flex;align-items:center;gap:10px;padding-top:34px}.paper{background:#fff;color:#111;margin:auto;padding:26px 22px;text-align:center;transition:width .2s}.paper.w58{width:240px}.paper.w80{width:330px}.paper .brandline{font-weight:900}.paper .num{font-size:3.4rem;font-weight:900;line-height:1;margin:16px 0}.paper .qr{margin-top:18px}.paper small{color:#666}
+.console-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.console-card{border:1px solid var(--line);padding:28px;background:#fff}.console-card p{color:var(--muted)}.console-card .big{font-size:2.5rem;font-weight:900;color:var(--red);line-height:1;margin:22px 0 8px}
+.use{background:var(--surface)}.use-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.use-card{background:#fff;padding:28px;border:1px solid var(--line)}.use-card p{color:var(--muted);margin-top:10px}
+.faq-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:64px}.faq-list{border-top:1px solid var(--line)}details{border-bottom:1px solid var(--line)}summary{list-style:none;cursor:pointer;padding:21px 42px 21px 0;font-weight:900;position:relative}summary:after{content:"+";position:absolute;right:4px;top:14px;color:var(--red);font-size:1.5rem}details[open] summary:after{content:"−"}details p{color:var(--muted);padding:0 42px 21px 0}
+.closing{background:var(--red);color:#fff;padding:88px 0}.closing-inner{display:flex;justify-content:space-between;align-items:center;gap:48px}.closing p{color:#ffe2e3;margin-top:16px}.closing .btn{background:#fff;color:#161718;flex:none}
+footer{background:#0d0e0f;color:#fff;padding:64px 0 28px}.footer-grid{display:grid;grid-template-columns:1.1fr repeat(4,1fr);gap:30px}.footer-grid img{width:190px;background:#fff;border-radius:8px;padding:6px}.footer-grid p,.footer-grid address{color:#b8bbbe;font-style:normal;font-size:.88rem}.footer-grid h3{font-size:.95rem;color:#ff6066;margin-bottom:10px}.footer-grid a{display:block;font-weight:800;margin-top:8px}.footer-bottom{border-top:1px solid #292c2f;margin-top:44px;padding-top:24px;color:#858a8e;font-size:.8rem;display:flex;justify-content:space-between;gap:20px}
+@media(max-width:980px){.nav-links{display:none}.hero-grid,.split,.designer-grid{grid-template-columns:1fr}.cards,.console-grid,.use-grid{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}.section-head{display:block}.section-head p{margin-top:16px}}
+@media(max-width:640px){.wrap{width:min(calc(100% - 28px),var(--max))}.section{padding:72px 0}.brand img{width:142px;height:45px}.nav .btn{display:none}.hero{padding-top:42px}.actions .btn{flex:1}.demo{padding:14px}.demo-grid{grid-template-columns:1fr}.ticket{width:min(270px,100%);margin:auto}.demo-foot{grid-template-columns:1fr}.cards,.console-grid,.use-grid,.flow,.controls,.faq-layout,.footer-grid{grid-template-columns:1fr}.phone-wrap{padding:24px 12px}.closing-inner{display:block}.closing .btn{width:100%;margin-top:28px}.footer-bottom{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Sistem Antrian Walk-In smartantri.id","description":"Antrian walk-in kelas Normal, Priority, dan VIP per loket dengan tiket termal dan opsi QR pelacakan antrean dari ponsel.","brand":{"@type":"Brand","name":"smartantri.id"}}</script>
+</head>
+<body>
+<header class="nav"><div class="wrap nav-inner">
+<a class="brand" href="https://www.smartantri.id/" aria-label="smartantri.id"><img src="/assets/logo-smartantri-id-horizontal.png" alt="smartantri.id — Pelayanan Prima, Bisnis Makin Berjaya"></a>
+<nav class="nav-links" aria-label="Navigasi halaman"><a href="#kelas">Kelas Antrian</a><a href="#alur">Alur</a><a href="#qr-ponsel">QR Ponsel</a><a href="#tiket">Tiket Termal</a><a href="#faq">FAQ</a></nav>
+<a class="btn btn-red" href="https://wa.me/6281143206009?text=Halo%20smartantri.id%2C%20saya%20ingin%20konsultasi%20antrian%20walk-in%2C%20tiket%20termal%2C%20dan%20QR%20pelacakan%20antrean." target="_blank" rel="noopener">Konsultasi WhatsApp</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="eyebrow">Antrian walk-in smartantri.id</p>
+<h1>Ambil nomor, pantau antrean dari ponsel.</h1>
+<p>Atur pengunjung yang datang langsung dengan kelas <strong>Normal, Priority, dan VIP</strong> untuk tiap loket. Kios mencetak tiket termal, display dan suara memanggil nomor, sedangkan opsi QR pada tiket dapat membantu pengunjung mengikuti posisi antreannya dari ponsel.</p>
+<div class="actions"><a class="btn btn-red" href="https://wa.me/6281143206009?text=Halo%20smartantri.id%2C%20saya%20ingin%20konsultasi%20antrian%20walk-in%2C%20tiket%20termal%2C%20dan%20QR%20pelacakan%20antrean." target="_blank" rel="noopener">Konsultasi via WhatsApp ↗</a><a class="btn btn-outline" href="#demo">Coba Demo Alur ↓</a></div>
+<div class="hero-note"><span class="check">✓</span><span>Konfigurasi mengikuti jumlah loket, jenis layanan, dan kebijakan prioritas instansi.</span></div>
+</div>
+
+<div class="demo" id="demo" aria-label="Demo interaktif pengambilan nomor antrian">
+<div class="demo-top"><div><strong>Kios Layanan Mandiri</strong><br><small>Pilih kelas dan layanan untuk melihat contoh tiket</small></div><span class="live">● Demo</span></div>
+<div class="demo-grid">
+<div class="kiosk">
+<h3>Selamat datang</h3><p>Silakan pilih kelas antrean.</p>
+<div class="class-grid" role="group" aria-label="Pilih kelas antrean">
+<button class="class-btn" data-class="Normal" data-prefix="A" data-counter="Loket 01" aria-pressed="true"><span><b>Normal</b><span>Layanan reguler</span></span><i class="dot normal"></i></button>
+<button class="class-btn" data-class="Priority" data-prefix="P" data-counter="Loket 02" aria-pressed="false"><span><b>Priority</b><span>Lansia, disabilitas, dan kebutuhan khusus</span></span><i class="dot priority"></i></button>
+<button class="class-btn" data-class="VIP" data-prefix="V" data-counter="Loket 03" aria-pressed="false"><span><b>VIP</b><span>Nasabah atau tamu prioritas</span></span><i class="dot vip"></i></button>
+</div>
+<label for="service"><strong>Jenis layanan</strong></label>
+<select id="service"><option>Customer Service</option><option>Teller</option><option>Administrasi</option><option>Pengambilan Dokumen</option></select>
+<button class="btn btn-red" id="issueTicket" type="button">Ambil Nomor Antrian</button>
+</div>
+<aside class="ticket" aria-live="polite">
+<small>smartantri.id</small>
+<div class="ticket-number" id="ticketNumber">A-027</div>
+<div class="ticket-meta"><strong id="ticketClass">Normal</strong> · <span id="ticketService">Customer Service</span><br><span id="ticketCounter">Menuju Loket 01 saat dipanggil</span></div>
+<div class="qr" id="ticketQr" aria-label="Contoh pola QR pelacakan antrean"></div>
+<div class="scan">Pindai untuk memantau antrean</div>
+<small id="ticketTime">Contoh tiket termal</small>
+</aside>
+</div>
+<div class="demo-foot">
+<div class="demo-stat"><b id="waitingCount">12</b><span>pengunjung menunggu</span></div>
+<div class="demo-stat"><b>3</b><span>loket aktif</span></div>
+<div class="demo-stat"><b id="estimate">±18 mnt</b><span>estimasi contoh</span></div>
+</div>
+</div>
+</div></section>
+
+<section class="section classes" id="kelas"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Kelas per loket</p><h2>Prioritas jelas, antrean tetap adil.</h2></div><p>Setiap loket dapat melayani semua kelas atau kelas tertentu. Aturan pemanggilan disusun bersama instansi agar pengunjung prioritas terbantu tanpa membuat antrean reguler berhenti.</p></div>
+<div class="cards">
+<article class="card"><span class="tag">Normal</span><h3>Layanan reguler</h3><p>Untuk pengunjung umum dengan urutan berdasarkan waktu kedatangan dan jenis layanan.</p><ul><li>Nomor dan warna kelas mudah dikenali</li><li>Dapat diarahkan ke loket yang tersedia</li><li>Estimasi tunggu tampil di ponsel</li></ul></article>
+<article class="card"><span class="tag">Priority</span><h3>Kebutuhan khusus</h3><p>Untuk lansia, penyandang disabilitas, ibu hamil, atau kategori lain sesuai kebijakan layanan.</p><ul><li>Petugas dapat membantu pengambilan nomor</li><li>Loket khusus atau loket fleksibel</li><li>Panggilan ulang bila belum hadir</li></ul></article>
+<article class="card"><span class="tag">VIP</span><h3>Tamu prioritas</h3><p>Untuk nasabah prioritas, tamu undangan, atau layanan premium yang memang disediakan instansi.</p><ul><li>Alur dan loket dapat dipisahkan</li><li>Nama layanan disesuaikan identitas instansi</li><li>Laporan terpisah per kelas</li></ul></article>
+</div>
+<p class="note"><strong>Catatan penerapan:</strong> nama kelas, syarat prioritas, rasio pemanggilan, dan pembagian loket adalah kebijakan instansi. Tim smartantri.id membantu menerjemahkannya menjadi konfigurasi sistem.</p>
+</div></section>
+
+<section class="section" id="alur"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Alur pelayanan</p><h2>Dari kios sampai loket, satu urutan yang mudah diikuti.</h2></div><p>Pengunjung tidak perlu berdiri dalam barisan panjang. Petugas melihat antrean yang sama pada konsol loket dan display ruang tunggu.</p></div>
+<div class="flow">
+<article class="step"><b>01</b><h3>Pilih layanan</h3><p>Pengunjung memilih kelas dan jenis layanan pada kios touchscreen atau dibantu petugas.</p></article>
+<article class="step"><b>02</b><h3>Cetak tiket</h3><p>Printer termal mengeluarkan nomor, kelas, layanan, dan waktu; QR pelacakan dapat ditambahkan sebagai opsi konfigurasi.</p></article>
+<article class="step"><b>03</b><h3>Pantau dari ponsel</h3><p>Pada konfigurasi dengan QR pelacakan, QR membuka halaman status berisi nomor yang sedang dilayani, sisa antrean, dan estimasi tunggu.</p></article>
+<article class="step"><b>04</b><h3>Dipanggil ke loket</h3><p>Display, panggilan suara, dan notifikasi status menunjukkan nomor serta loket tujuan.</p></article>
+</div>
+</div></section>
+
+<section class="section" id="qr-ponsel" style="background:var(--surface)"><div class="wrap split">
+<div>
+<p class="eyebrow">QR pelacakan antrean</p>
+<h2>Ruang tunggu lebih lengang, pengunjung tetap tahu gilirannya.</h2>
+<p class="lead">Pada konfigurasi dengan QR pelacakan, setelah memindai QR pada tiket, pengunjung dapat menunggu di area yang lebih nyaman sambil memantau perkembangan antrean dari ponselnya.</p>
+<p><strong>Catatan:</strong> QR pelacakan dan estimasi tunggu adalah opsi konfigurasi yang disesuaikan dengan kebutuhan dan infrastruktur instansi; pola QR pada demo halaman ini adalah contoh tampilan.</p>
+<div class="feature-list">
+<div class="feature"><span>1</span><div><strong>Posisi antrean</strong><p>Nomor sendiri, nomor yang sedang dilayani, dan jumlah pengunjung di depan.</p></div></div>
+<div class="feature"><span>2</span><div><strong>Estimasi waktu</strong><p>Perkiraan tunggu berdasarkan antrean dan kecepatan layanan yang tercatat.</p></div></div>
+<div class="feature"><span>3</span><div><strong>Pengingat giliran</strong><p>Status berubah saat nomor mendekati panggilan atau diarahkan ke loket tertentu.</p></div></div>
+<div class="feature"><span>4</span><div><strong>Tanpa antre di depan loket</strong><p>Pengunjung cukup kembali ketika gilirannya hampir tiba.</p></div></div>
+</div>
+</div>
+<div class="phone-wrap"><div class="phone"><div class="phone-screen">
+<small>Status antrean Anda</small>
+<div class="phone-number" id="phoneNumber">A-027</div>
+<strong id="phoneClass">Normal · Customer Service</strong>
+<div class="progress" aria-label="Kemajuan antrean contoh"><i></i></div>
+<div class="phone-row"><span>Sedang dilayani</span><strong>A-019</strong></div>
+<div class="phone-row"><span>Di depan Anda</span><strong>7 nomor</strong></div>
+<div class="phone-row"><span>Estimasi tunggu</span><strong>±18 menit</strong></div>
+<div class="phone-row"><span>Loket tujuan</span><strong id="phoneCounter">Loket 01</strong></div>
+<div class="phone-alert"><strong>Siapkan dokumen Anda.</strong><br>Anda akan dipanggil melalui display dan panggilan suara.</div>
+</div></div></div>
+</div></section>
+
+<section class="section designer" id="tiket"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Desain tiket termal</p><h2>Tiket kecil, informasi pentingnya lengkap.</h2></div><p>Nama instansi, nomor, kelas, layanan, loket, waktu, pesan singkat, dan QR dapat disusun mengikuti ukuran kertas printer yang digunakan.</p></div>
+<div class="designer-grid">
+<div class="controls">
+<div class="control"><label for="institution">Nama instansi</label><input id="institution" value="Kantor Layanan Anda" maxlength="42"></div>
+<div class="control"><label for="paperSize">Lebar kertas</label><select id="paperSize"><option value="w58">58 mm</option><option value="w80" selected>80 mm</option></select></div>
+<div class="control"><label for="ticketMessage">Pesan pada tiket</label><input id="ticketMessage" value="Mohon menunggu sampai nomor dipanggil" maxlength="64"></div>
+<label class="switch"><input type="checkbox" id="showQr" checked> Tampilkan QR pelacakan</label>
+</div>
+<div class="paper w80" id="paperPreview">
+<div class="brandline" id="paperInstitution">Kantor Layanan Anda</div>
+<small>Nomor Antrian</small>
+<div class="num" id="paperNumber">A-027</div>
+<div><strong id="paperClass">Normal</strong> · <span id="paperService">Customer Service</span></div>
+<div class="qr" id="paperQr" aria-label="Contoh pola QR pada tiket"></div>
+<strong>Pindai untuk memantau antrean</strong>
+<p><small id="paperMessage">Mohon menunggu sampai nomor dipanggil</small></p>
+</div>
+</div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Konsol petugas & pemantauan</p><h2>Petugas memanggil, sistem mencatat.</h2></div><p>Alur loket dirancang agar petugas dapat fokus melayani, sementara manajemen memperoleh data untuk menyeimbangkan jumlah loket dan jam sibuk.</p></div>
+<div class="console-grid">
+<article class="console-card"><h3>Panggil berikutnya</h3><div class="big">1 ketuk</div><p>Panggil, panggil ulang, mulai layanan, selesai, lewati sementara, atau alihkan ke loket lain.</p></article>
+<article class="console-card"><h3>Beban antrean langsung</h3><div class="big">Live</div><p>Jumlah menunggu per kelas dan layanan, loket aktif, serta nomor yang belum hadir.</p></article>
+<article class="console-card"><h3>Laporan layanan</h3><div class="big">Terukur</div><p>Waktu tunggu, durasi layanan, volume per loket, jam puncak, dan nomor yang terlewat.</p></article>
+</div>
+</div></section>
+
+<section class="section use"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Cocok untuk</p><h2>Layanan datang langsung dengan kebutuhan prioritas.</h2></div><p>Konfigurasi dapat dimulai dari satu area layanan lalu dikembangkan ke loket, lantai, atau cabang lain.</p></div>
+<div class="use-grid">
+<article class="use-card"><h3>Bank & BPR</h3><p>Teller, customer service, nasabah prioritas, dan layanan dokumen dalam alur yang terpisah.</p></article>
+<article class="use-card"><h3>Rumah sakit & klinik</h3><p>Registrasi, poli, farmasi, pembayaran, serta prioritas pasien sesuai kebijakan fasilitas.</p></article>
+<article class="use-card"><h3>Layanan publik</h3><p>Dukcapil, MPP, perizinan, pengadilan, Samsat, dan kantor pelayanan masyarakat.</p></article>
+<article class="use-card"><h3>Kampus & sekolah</h3><p>Administrasi akademik, keuangan, penerimaan peserta didik, dan pengambilan dokumen.</p></article>
+<article class="use-card"><h3>Service center</h3><p>Penerimaan unit, konsultasi teknis, pengambilan hasil perbaikan, dan pelanggan prioritas.</p></article>
+<article class="use-card"><h3>Kantor cabang</h3><p>Standar kelas, tiket, display, dan laporan yang konsisten di beberapa lokasi.</p></article>
+</div>
+</div></section>
+
+<section class="section" id="faq"><div class="wrap faq-layout">
+<div><p class="eyebrow">Pertanyaan umum</p><h2>Yang perlu diketahui sebelum menerapkan.</h2><p class="muted" style="margin-top:18px">Ceritakan jumlah loket dan alur layanan Anda. Tim kami membantu menyusun konfigurasi yang sesuai.</p></div>
+<div class="faq-list">
+<details><summary>Apakah kelas Priority dan VIP wajib digunakan?</summary><p>Tidak. Instansi dapat memakai satu kelas saja, dua kelas, atau tiga kelas. Nama dan syarat tiap kelas mengikuti kebijakan layanan masing-masing.</p></details>
+<details><summary>Apakah satu loket bisa melayani beberapa kelas?</summary><p>Bisa. Loket dapat diatur melayani semua kelas, kelas tertentu, atau berubah mengikuti jadwal dan beban antrean.</p></details>
+<details><summary>Apa fungsi QR pada tiket termal?</summary><p>Pada konfigurasi dengan QR pelacakan, QR membuka halaman status antrean di ponsel sehingga pengunjung dapat melihat nomor yang sedang dilayani, sisa antrean, estimasi tunggu, dan loket tujuan.</p></details>
+<details><summary>Apakah desain tiket dapat memakai identitas instansi?</summary><p>Nama instansi, pesan, susunan informasi, dan elemen visual hitam-putih dapat disesuaikan dengan printer termal serta identitas layanan.</p></details>
+<details><summary>Apakah tersedia display dan panggilan suara?</summary><p>Konfigurasi dapat mencakup display ruang tunggu, display loket, panggilan suara, konsol petugas, kios, printer, dan laporan.</p></details>
+<details><summary>Bagaimana cara mengetahui konfigurasi yang tepat?</summary><p>Hubungi tim smartantri.id melalui WhatsApp dan sampaikan jenis layanan, jumlah loket, perkiraan pengunjung harian, serta kebutuhan prioritas.</p></details>
+</div>
+</div></section>
+
+<section class="closing"><div class="wrap closing-inner">
+<div><h2>Siap membuat antrean walk-in lebih tertib?</h2><p>Konsultasikan kelas antrean, jumlah loket, tiket termal, dan QR pelacakan untuk instansi Anda.</p></div>
+<a class="btn" href="https://wa.me/6281143206009?text=Halo%20smartantri.id%2C%20saya%20ingin%20konsultasi%20antrian%20walk-in%2C%20tiket%20termal%2C%20dan%20QR%20pelacakan%20antrean." target="_blank" rel="noopener">Konsultasi via WhatsApp ↗</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="footer-grid">
+<div><img src="/assets/logo-smartantri-id-horizontal.png" alt="smartantri.id"><p style="margin-top:18px">smartantri.id adalah solusi mesin antrian milik CV Smart Indonesia.</p><a href="https://wa.me/6281143206009" target="_blank" rel="noopener">0811-4320-6009</a></div>
+<div><h3>Semarang</h3><address>Jl. Depok Dalam III No.31, Pedurungan Tengah, Pedurungan, Semarang 50192</address><a href="tel:+6281143206009">0811-4320-6009</a></div>
+<div><h3>Solo</h3><address>Jl. Pajajaran Utara I No.30a, Sumber, Banjarsari, Surakarta 57138</address><a href="tel:+6281143206004">0811-4320-6004</a></div>
+<div><h3>Manado</h3><address>Ruko Mega Surya Smart 01, Jl. Piere Tendean No.04, Titiwungen Selatan, Sario, Manado 95113</address><a href="tel:+6281143206008">0811-4320-6008</a></div>
+<div><h3>Gorontalo</h3><address>Jl. Nani Wartabone No.144, Heledulaa Selatan, Kota Timur, Gorontalo 96134</address><a href="tel:+6281143206001">0811-4320-6001</a></div>
+</div>
+<div class="footer-bottom"><span>© 2026 CV Smart Indonesia · smartantri.id</span><span>Pelayanan Prima, Bisnis Makin Berjaya</span></div>
+</div></footer>
+
+<script>
+(function(){
+  var selected={name:'Normal',prefix:'A',counter:'Loket 01'};
+  var counters={A:27,P:8,V:4};
+  var waiting=12;
+  function drawQr(el,seed){
+    el.innerHTML='';
+    var n=seed.split('').reduce(function(a,c){return a+c.charCodeAt(0)},0);
+    for(var i=0;i<81;i++){
+      var cell=document.createElement('i');
+      var x=i%9,y=Math.floor(i/9);
+      var finder=(x<3&&y<3)||(x>5&&y<3)||(x<3&&y>5);
+      var on=finder ? (x===0||x===2||x===6||x===8||y===0||y===2||y===6||y===8||(x===1&&y===1)||(x===7&&y===1)||(x===1&&y===7)) : (((i*17+n*13)%11)<5);
+      if(on)cell.className='on';
+      el.appendChild(cell);
+    }
+  }
+  function render(){
+    var service=document.getElementById('service').value;
+    var number=selected.prefix+'-'+String(counters[selected.prefix]).padStart(3,'0');
+    document.getElementById('ticketNumber').textContent=number;
+    document.getElementById('ticketClass').textContent=selected.name;
+    document.getElementById('ticketService').textContent=service;
+    document.getElementById('ticketCounter').textContent='Menuju '+selected.counter+' saat dipanggil';
+    document.getElementById('phoneNumber').textContent=number;
+    document.getElementById('phoneClass').textContent=selected.name+' · '+service;
+    document.getElementById('phoneCounter').textContent=selected.counter;
+    document.getElementById('paperNumber').textContent=number;
+    document.getElementById('paperClass').textContent=selected.name;
+    document.getElementById('paperService').textContent=service;
+    document.getElementById('waitingCount').textContent=waiting;
+    document.getElementById('estimate').textContent='±'+Math.max(3,waiting+6)+' mnt';
+    drawQr(document.getElementById('ticketQr'),number+service);
+    drawQr(document.getElementById('paperQr'),number+service);
+  }
+  document.querySelectorAll('.class-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('.class-btn').forEach(function(b){b.setAttribute('aria-pressed','false')});
+      btn.setAttribute('aria-pressed','true');
+      selected={name:btn.dataset.class,prefix:btn.dataset.prefix,counter:btn.dataset.counter};
+      render();
+    });
+  });
+  document.getElementById('service').addEventListener('change',render);
+  document.getElementById('issueTicket').addEventListener('click',function(){
+    counters[selected.prefix]++;
+    waiting++;
+    document.getElementById('ticketTime').textContent='Dicetak '+new Date().toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'})+' WIB · contoh demo';
+    render();
+  });
+  document.getElementById('institution').addEventListener('input',function(e){document.getElementById('paperInstitution').textContent=e.target.value||'Kantor Layanan Anda'});
+  document.getElementById('ticketMessage').addEventListener('input',function(e){document.getElementById('paperMessage').textContent=e.target.value});
+  document.getElementById('paperSize').addEventListener('change',function(e){var p=document.getElementById('paperPreview');p.classList.remove('w58','w80');p.classList.add(e.target.value)});
+  document.getElementById('showQr').addEventListener('change',function(e){document.getElementById('paperQr').style.display=e.target.checked?'grid':'none'});
+  render();
+})();
+</script>
+</body>
+</html>
