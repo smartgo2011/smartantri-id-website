@@ -307,12 +307,27 @@
   "inLanguage": "id-ID"
 }
 </script>
+<link rel="preload" as="image" href="/assets/logo-smartantri-id-horizontal.png" fetchpriority="high">
+
+<style id="visual-fix-20261227">
+/* Perbaikan visual 27 Des 2026 */
+.nav-menu>li>a,.drop-btn,.art-nav>a,.art-drop>a{white-space:nowrap}
+@media(max-width:1320px){.nav-menu>li>a,.drop-btn{padding:12px 6px;font-size:.85rem}.nav-cta{padding:0 12px}}
+.product-stage{min-height:0!important;aspect-ratio:4/3}
+.product-stage img{object-fit:contain!important;object-position:center!important;background:#f4f4f5}
+.pd-photo img{height:auto!important;max-height:560px;object-fit:contain!important;background:#f4f4f5}
+.art-index-head{display:flex;flex-direction:column;align-items:center;text-align:center}
+.art-index-head .eyebrow{justify-content:center}
+.art-card-body h2{text-align:left}
+.contact-card .btn{display:inline-flex;align-items:center;gap:8px}
+@media(max-width:720px){.product-stage{aspect-ratio:4/3}.pd-photo img{max-height:420px}}
+</style>
 </head>
 <body class="art-page">
 <header class="art-site-header">
   <div class="wrap art-header-inner">
     <a class="art-brand" href="/" aria-label="smartantri.id - Beranda">
-      <img src="/assets/logo-smartantri-id-horizontal.png" alt="smartantri.id" width="170" height="48">
+      <img src="/assets/logo-smartantri-id-horizontal.png" alt="smartantri.id" width="170" height="48" fetchpriority="high" decoding="async">
     </a>
     <nav class="art-nav" aria-label="Navigasi utama">
       <a href="/">Beranda</a>
@@ -370,7 +385,7 @@
 <main>
   <div class="wrap">
     <nav class="art-breadcrumb" aria-label="Breadcrumb"><a href="/">Beranda</a> &rsaquo; <a href="/artikel/">Artikel</a> &rsaquo; Layanan Wilayah</nav>
-    <div class="art-hero-visual"><div class="art-visual-text"><span class="kicker">Layanan Wilayah</span><h2>Jual Mesin Antrian di Solo: Solusi Antrian Rapi untuk Solo Raya</h2></div></div>
+    <div class="art-hero-visual"><div class="art-visual-text"><span class="kicker">Layanan Wilayah</span><h2>Panduan smartantri.id</h2></div></div>
     <div class="art-heading">
       <div class="blog-meta"><span>Layanan Wilayah</span><span>14 Oktober 2026</span><span>5 menit</span></div>
       <h1>Jual Mesin Antrian di Solo: Solusi Antrian Rapi untuk Solo Raya</h1>
@@ -423,8 +438,7 @@
           <li><a href="/paket/">Paket &amp; Spesifikasi</a></li>
           <li><a href="/portofolio/">Portofolio</a></li>
           <li><a href="/artikel/">Artikel</a></li>
-          <li><a href="/kontak/#tentang">Tentang Kami</a>
-      <a href="/kontak/">Kontak</a></li>
+          <li><a href="/kontak/#tentang">Tentang Kami</a></li><li><a href="/kontak/">Kontak</a></li>
         </ul>
       </div>
       <div>

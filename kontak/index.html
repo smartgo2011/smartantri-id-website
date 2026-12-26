@@ -403,12 +403,27 @@ table.cmp th{background:var(--surface);font-family:'Manrope'}
   "inLanguage": "id-ID"
 }
 </script>
+<link rel="preload" as="image" href="/assets/logo-smartantri-id-horizontal.png" fetchpriority="high">
+
+<style id="visual-fix-20261227">
+/* Perbaikan visual 27 Des 2026 */
+.nav-menu>li>a,.drop-btn,.art-nav>a,.art-drop>a{white-space:nowrap}
+@media(max-width:1320px){.nav-menu>li>a,.drop-btn{padding:12px 6px;font-size:.85rem}.nav-cta{padding:0 12px}}
+.product-stage{min-height:0!important;aspect-ratio:4/3}
+.product-stage img{object-fit:contain!important;object-position:center!important;background:#f4f4f5}
+.pd-photo img{height:auto!important;max-height:560px;object-fit:contain!important;background:#f4f4f5}
+.art-index-head{display:flex;flex-direction:column;align-items:center;text-align:center}
+.art-index-head .eyebrow{justify-content:center}
+.art-card-body h2{text-align:left}
+.contact-card .btn{display:inline-flex;align-items:center;gap:8px}
+@media(max-width:720px){.product-stage{aspect-ratio:4/3}.pd-photo img{max-height:420px}}
+</style>
 </head>
 <body>
 <header class="art-site-header">
   <div class="wrap art-header-inner">
     <a class="art-brand" href="/" aria-label="smartantri.id - Beranda">
-      <img src="/assets/logo-smartantri-id-horizontal.png" alt="smartantri.id" width="170" height="48">
+      <img src="/assets/logo-smartantri-id-horizontal.png" alt="smartantri.id" width="170" height="48" fetchpriority="high" decoding="async">
     </a>
     <nav class="art-nav" aria-label="Navigasi utama">
       <a href="/">Beranda</a>
@@ -469,10 +484,10 @@ table.cmp th{background:var(--surface);font-family:'Manrope'}
 <section class="pd-hero" id="tentang"><p class="eyebrow">Kontak & Tentang Kami</p><h1>Hubungi tim smartantri.id.</h1><p class="pd-lead">smartantri.id adalah solusi mesin antrian digital milik CV Smart Indonesia, melayani sejak 2011 dari Semarang, Solo, Manado, dan Gorontalo. Ceritakan jumlah loket, jenis layanan, dan kota pemasangan — tim kami membantu memilih paket dan menyusun penawaran.</p><div class="hero-actions"><a class="btn btn-red" href="https://wa.me/6281143206009?text=Halo%20smartantri.id%2C%20saya%20ingin%20konsultasi%20Kontak%20smartantri.id.%20Mohon%20info%20paket%2C%20spesifikasi%2C%20dan%20penawarannya." target="_blank" rel="noopener">Chat WhatsApp</a><a class="btn btn-outline" href="mailto:info@smartindonesia.id">info@smartindonesia.id</a></div></section>
 <figure class="pd-photo"><img src="/assets/kantor-semarang.jpg" alt="Kantor dan workshop CV Smart Indonesia Semarang" loading="eager"><figcaption>Kantor dan workshop CV Smart Indonesia di Semarang.</figcaption></figure>
 <section class="pd-section"><h2>Kantor cabang</h2><div class="contact-grid">
-<article class="contact-card"><h2>Semarang</h2><address>Jl. Depok Dalam III No.31, Pedurungan Tengah, Kec. Pedurungan, Kota Semarang 50192</address><a class="btn btn-red" href="https://wa.me/6281143206009?text=Halo%20smartantri.id%20Semarang%2C%20saya%20ingin%20konsultasi%20mesin%20antrian." target="_blank" rel="noopener">WA <a href="https://wa.me/6281143206009?text=Halo%20smartantri.id%2C%20saya%20ingin%20konsultasi%20mesin%20antrian." target="_blank" rel="noopener">0811-4320-6009</a></a></article>
-<article class="contact-card"><h2>Solo</h2><address>Jl. Pajajaran Utara I No.30a, Sumber, Banjarsari, Surakarta 57138</address><a class="btn btn-red" href="https://wa.me/6281143206004?text=Halo%20smartantri.id%20Solo%2C%20saya%20ingin%20konsultasi%20mesin%20antrian." target="_blank" rel="noopener">WA <a href="https://wa.me/6281143206004?text=Halo%20smartantri.id%2C%20saya%20ingin%20konsultasi%20mesin%20antrian." target="_blank" rel="noopener">0811-4320-6004</a></a></article>
-<article class="contact-card"><h2>Manado</h2><address>Ruko Mega Surya Smart 01, Jl. Piere Tendean No.04, Titiwungen Sel., Sario, Manado 95113</address><a class="btn btn-red" href="https://wa.me/6281143206008?text=Halo%20smartantri.id%20Manado%2C%20saya%20ingin%20konsultasi%20mesin%20antrian." target="_blank" rel="noopener">WA <a href="https://wa.me/6281143206008?text=Halo%20smartantri.id%2C%20saya%20ingin%20konsultasi%20mesin%20antrian." target="_blank" rel="noopener">0811-4320-6008</a></a></article>
-<article class="contact-card"><h2>Gorontalo</h2><address>Jl. Nani Wartabone No.144, Heledulaa Sel., Kota Tim., Gorontalo 96134</address><a class="btn btn-red" href="https://wa.me/6281143206001?text=Halo%20smartantri.id%20Gorontalo%2C%20saya%20ingin%20konsultasi%20mesin%20antrian." target="_blank" rel="noopener">WA <a href="https://wa.me/6281143206001?text=Halo%20smartantri.id%2C%20saya%20ingin%20konsultasi%20mesin%20antrian." target="_blank" rel="noopener">0811-4320-6001</a></a></article>
+<article class="contact-card"><h2>Semarang</h2><address>Jl. Depok Dalam III No.31, Pedurungan Tengah, Kec. Pedurungan, Kota Semarang 50192</address><a class="btn btn-red" href="https://wa.me/6281143206009?text=Halo%20smartantri.id%20Semarang%2C%20saya%20ingin%20konsultasi%20mesin%20antrian." target="_blank" rel="noopener">WA 0811-4320-6009</a></article>
+<article class="contact-card"><h2>Solo</h2><address>Jl. Pajajaran Utara I No.30a, Sumber, Banjarsari, Surakarta 57138</address><a class="btn btn-red" href="https://wa.me/6281143206004?text=Halo%20smartantri.id%20Solo%2C%20saya%20ingin%20konsultasi%20mesin%20antrian." target="_blank" rel="noopener">WA 0811-4320-6004</a></article>
+<article class="contact-card"><h2>Manado</h2><address>Ruko Mega Surya Smart 01, Jl. Piere Tendean No.04, Titiwungen Sel., Sario, Manado 95113</address><a class="btn btn-red" href="https://wa.me/6281143206008?text=Halo%20smartantri.id%20Manado%2C%20saya%20ingin%20konsultasi%20mesin%20antrian." target="_blank" rel="noopener">WA 0811-4320-6008</a></article>
+<article class="contact-card"><h2>Gorontalo</h2><address>Jl. Nani Wartabone No.144, Heledulaa Sel., Kota Tim., Gorontalo 96134</address><a class="btn btn-red" href="https://wa.me/6281143206001?text=Halo%20smartantri.id%20Gorontalo%2C%20saya%20ingin%20konsultasi%20mesin%20antrian." target="_blank" rel="noopener">WA 0811-4320-6001</a></article>
 </div></section>
 <section class="pd-section"><h2>Kirim kebutuhan Anda</h2><p>Isi singkat, lalu lanjutkan ke WhatsApp. Data tidak disimpan di situs ini.</p>
 <form class="contact-form" id="contactForm"><label>Nama<input name="nama" required autocomplete="name"></label><label>Instansi / perusahaan<input name="instansi" autocomplete="organization"></label><label>Kota pemasangan<input name="kota" required></label><label>Kebutuhan<select name="kebutuhan"><option>Mesin Antrian Touchscreen</option><option>Mesin Antrian Tombol</option><option>Display & Signage Antrian</option><option>Software SmartAntri Suite</option><option>Antrian Walk-In & QR Pelacakan</option><option>SmartSanitasi</option><option>Paket & Spesifikasi Mesin Antrian</option></select></label><label>Ceritakan kebutuhan<textarea name="pesan" rows="4" placeholder="Jumlah loket, jenis layanan, dan target pemasangan"></textarea></label><button class="btn btn-red" type="submit">Kirim via WhatsApp</button></form></section>
@@ -495,8 +510,7 @@ table.cmp th{background:var(--surface);font-family:'Manrope'}
           <li><a href="/paket/">Paket &amp; Spesifikasi</a></li>
           <li><a href="/portofolio/">Portofolio</a></li>
           <li><a href="/artikel/">Artikel</a></li>
-          <li><a href="/kontak/#tentang">Tentang Kami</a>
-      <a href="/kontak/">Kontak</a></li>
+          <li><a href="/kontak/#tentang">Tentang Kami</a></li><li><a href="/kontak/">Kontak</a></li>
         </ul>
       </div>
       <div>
